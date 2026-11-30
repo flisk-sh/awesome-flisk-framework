@@ -8,7 +8,10 @@
     "done-without-green": "block",
     "api-contract": "block",
     "migrations-append-only": "block",
-    "north-star": "report"
+    "north-star": "report",
+    "model-deprecation": "report",
+    "llm-surface": "report",
+    "grasp": "report"
   },
   "status": "experimental",
   "owner": "@odykyi",
