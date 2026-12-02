@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a problem in awesome-flisk-framework
+body:
+  - type: input
+    id: field-1
+    attributes:
+      label: Entry name
+    validations:
+      required: true
+  - type: input
+    id: field-2
+    attributes:
+      label: Entry URL
+    validations:
+      required: true
+  - type: textarea
+    id: field-3
+    attributes:
+      label: Why does this entry need to change?
+    validations:
+      required: true
