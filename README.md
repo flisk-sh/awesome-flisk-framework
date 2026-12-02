@@ -57,7 +57,7 @@ A curated map of **Flisk (Tilt Development Kit)**: the CLI, guides, examples, in
 - [website](https://github.com/flisk-sh/website): source for the official documentation and project site. **Official**
 - [Examples guide](https://flisk.sh/docs/examples/): walkthroughs of projects built with Flisk. **Official**
 - [Core repository docs](https://github.com/flisk-sh/flisk/tree/main/docs): detailed framework documentation. **Official**
-- [Contributing to flisk](https://github.com/flisk-sh/flisk/blob/main/.github/CONTRIBUTING.md): development setup and contribution workflow. **Official**
+- [Contributing to flisk](https://github.com/flisk-sh/flisk-cli/blob/main/.github/CONTRIBUTING.md): development setup and contribution workflow. **Official**
 - [MCP guide](https://github.com/flisk-sh/flisk/blob/main/docs/mcp.md): scaffold a Model Context Protocol server as a resource that `flisk up` starts like any other service. **Official**
 - [Bring-your-own (BYO) guide](https://github.com/flisk-sh/flisk/blob/main/docs/byo.md): wrap an existing service with Flisk orchestration without generating application code. **Official**
 - [WSL2 guide](https://github.com/flisk-sh/flisk/blob/main/docs/wsl2.md): run Flisk on Windows through WSL2. **Official**
@@ -74,7 +74,7 @@ Live checks, end-to-end coverage, and benchmark records for the core framework.
 | Resource-type coverage | [E2E resource types workflow](https://github.com/flisk-sh/flisk/actions/workflows/e2e-resource-types.yml) starts each resource type on a real stack. **Official** |
 | Benchmarks | [Benchmarks workflow](https://github.com/flisk-sh/flisk/actions/workflows/benchmarks.yml) records timings, including the 100-service ERP landscape. **Official** |
 | Scale fixture | [flisk-erp-system](https://github.com/flisk-sh/flisk-erp-system) is the multi-domain fixture used for scale testing. **Official** |
-| Recorded results | [Benchmark results](https://github.com/flisk-sh/flisk/tree/main/docs/benchmarks/results) contains timestamped raw result files. **Official** |
+| Recorded results | [Benchmark documentation](https://github.com/flisk-sh/flisk-cli/tree/main/docs/benchmarks) covers measurements and how to reproduce them. **Official** |
 | Scale benchmark | [Flisk scale and cold-boot measurements](https://github.com/flisk-sh/flisk/blob/main/docs/benchmarks/scale-bench.md) explains the 100-service fixture, setup, and measurement caveats. **Official** |
 
 For current run state, open a workflow above. Result files are point-in-time records, not a live performance dashboard.
@@ -327,9 +327,9 @@ Prefer [flisk docs](https://github.com/flisk-sh/flisk/tree/main/docs) when the g
 | Title | URL | Topic | Label | Maps to |
 | --- | --- | --- | --- | --- |
 | ["Bind for 0.0.0.0:PORT failed: port is already allocated" every time I add a new service](https://gist.github.com/kburym/72921806b31b037686d0539fbe9b0643) | [Permalink](https://gist.github.com/kburym/72921806b31b037686d0539fbe9b0643) | ports | **Official** | [`flisk resources --ports`](https://github.com/flisk-sh/flisk#quick-start) |
-| ["Error: connect ECONNREFUSED 127.0.0.1" between two of my own containers — the localhost trap](https://gist.github.com/kburym/39c7cd4e88cbcafb3e2d55fcbb13fdce) | [Permalink](https://gist.github.com/kburym/39c7cd4e88cbcafb3e2d55fcbb13fdce) | networking | **Official** | [Local routing and `*.localhost` example](https://github.com/flisk-sh/flisk/blob/main/docs/with-helm.md#one-backend-through-both-paths) |
+| ["Error: connect ECONNREFUSED 127.0.0.1" between two of my own containers — the localhost trap](https://gist.github.com/kburym/39c7cd4e88cbcafb3e2d55fcbb13fdce) | [Permalink](https://gist.github.com/kburym/39c7cd4e88cbcafb3e2d55fcbb13fdce) | networking | **Official** | Local routing and `*.localhost` example |
 | ["depends_on doesn't wait for another service" — the Docker Compose startup-order trap](https://gist.github.com/kburym/c3f873b9132ef7f622fc75359675f3fe) | [Permalink](https://gist.github.com/kburym/c3f873b9132ef7f622fc75359675f3fe) | compose | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk#quick-start) |
-| [Cannot find module errors across my TypeScript monorepo services — the tsconfig paths trap](https://gist.github.com/kburym/74c419dab1f9901b9a26c9c25aea20f8) | [Permalink](https://gist.github.com/kburym/74c419dab1f9901b9a26c9c25aea20f8) | typescript | **Official** | [TypeScript generator and wiring overview](https://github.com/flisk-sh/flisk/blob/main/docs/TOPOLOGY.md#stage-2-tilt-discovers-resources-and-generates-runtime-configuration) |
+| [Cannot find module errors across my TypeScript monorepo services — the tsconfig paths trap](https://gist.github.com/kburym/74c419dab1f9901b9a26c9c25aea20f8) | [Permalink](https://gist.github.com/kburym/74c419dab1f9901b9a26c9c25aea20f8) | typescript | **Official** | TypeScript generator and wiring overview |
 | [Bun's --hot flag silently stopped working the moment I put it in Docker. Here's why](https://gist.github.com/kburym/f0d3b98aadc3b754cb19f108be020ef8) | [Permalink](https://gist.github.com/kburym/f0d3b98aadc3b754cb19f108be020ef8) | bun | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk#quick-start) |
 | [Minikube ate 12GB of my RAM and took 11 minutes to boot. Here's what I replaced it with](https://gist.github.com/kburym/cefe315108b0329d52b7c06b0a92f42a) | [Permalink](https://gist.github.com/kburym/cefe315108b0329d52b7c06b0a92f42a) | k8s-local | **Official** | [Flisk features and local runtime](https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md) |
 | [I fixed my CORS hell and port-collision nightmare by killing my Docker Compose file](https://gist.github.com/kburym/5022d1d89c9765e039946b2601bf12ae) | [Permalink](https://gist.github.com/kburym/5022d1d89c9765e039946b2601bf12ae) | networking | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk#quick-start) |
@@ -489,15 +489,15 @@ Flisk references: [CLI scripts and dependencies](https://github.com/flisk-sh/fli
 
 ## Security and identity
 
-- [Security policy](https://github.com/flisk-sh/flisk/blob/main/.github/SECURITY.md): responsible vulnerability reporting for the core project. **Official**
+- [Security policy](https://github.com/flisk-sh/flisk-cli/blob/main/.github/SECURITY.md): responsible vulnerability reporting for the core project. **Official**
 - [flisk-auth-queue-email-example](https://github.com/flisk-sh/flisk-auth-queue-email-example): local identity, queue, and email example with an OIDC emulator, NATS JetStream, and Mailpit. **Official**
 - [flisk-user-management](https://github.com/flisk-sh/flisk-user-management): identity and user-management demo organized into Flisk stacks. **Official**
 
 ## Extensions and historical projects
 
-- [Current CLI extensions](https://github.com/flisk-sh/flisk/tree/main/runtime/ext): extension and IDE integration source maintained in the core monorepo. **Official**
+- [Current CLI extensions](https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext): extension and IDE integration source maintained in the core monorepo. **Official**
 - [flisk-discovery](https://github.com/flisk-sh/flisk): **Archived.** Earlier standalone service-discovery repository; current development is in [flisk](https://github.com/flisk-sh/flisk).
-- [flisk-ext](https://github.com/flisk-sh/flisk): **Archived.** Earlier extensions repository. Use the [current Flisk extension source](https://github.com/flisk-sh/flisk/tree/main/runtime/ext) for current work.
+- [flisk-ext](https://github.com/flisk-sh/flisk): **Archived.** Earlier extensions repository. Use the [current Flisk extension source](https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext) for current work.
 - [flisk](https://github.com/flisk-sh/tdk): **Archived.** Earlier platform specifications and generators repository; consult the current core repository and website for maintained material.
 
 ## Community and contribution
