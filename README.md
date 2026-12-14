@@ -3,8 +3,7 @@
 A curated map of **Flisk (Tilt Development Kit)**: the CLI, guides, examples, integrations, and community resources for running a microservice landscape locally with Docker and Tilt.
 
 <p>
-  <a href="https://github.com/flisk-sh/flisk-cli/actions/workflows/ci.yml"><img alt="Core CI status" src="https://img.shields.io/github/actions/workflow/status/flisk-sh/flisk/ci.yml?branch=main&style=flat-square&label=CI&color=EE924E"></a>
-  <a href="https://github.com/flisk-sh/flisk-cli/actions/workflows/e2e-journeys.yml"><img alt="End-to-end journeys status" src="https://img.shields.io/github/actions/workflow/status/flisk-sh/flisk/e2e-journeys.yml?branch=main&style=flat-square&label=E2E%20journeys&color=EE924E"></a>
+  <a href="https://github.com/flisk-sh/flisk-cli/actions/workflows/ci.yml"><img alt="Core CI status" src="https://img.shields.io/github/actions/workflow/status/flisk-sh/flisk-cli/ci.yml?branch=main&style=flat-square&label=CI&color=EE924E"></a>
   <a href="https://github.com/flisk-sh/flisk-cli"><img alt="Core repository stars" src="https://img.shields.io/github/stars/flisk-sh/flisk?style=flat-square&color=EE924E"></a>
   <a href="https://www.npmjs.com/package/@flisk-sh/flisk"><img alt="Flisk CLI npm version" src="https://img.shields.io/npm/v/%40flisk-sh%2Fflisk?style=flat-square&color=EE924E"></a>
   <a href="https://github.com/flisk-sh/flisk-cli/blob/main/LICENSE"><img alt="Core project license" src="https://img.shields.io/github/license/flisk-sh/flisk?style=flat-square&color=EE924E"></a>
@@ -70,9 +69,6 @@ Live checks, end-to-end coverage, and benchmark records for the core framework.
 | Signal | Resource |
 | --- | --- |
 | Continuous integration | [Core CI workflow](https://github.com/flisk-sh/flisk-cli/actions/workflows/ci.yml) validates the main repository checks. **Official** |
-| Journey coverage | [E2E journeys workflow](https://github.com/flisk-sh/flisk-cli/actions/workflows/e2e-journeys.yml) runs the first-run demo, quickstart, and other user journeys against a real stack. **Official** |
-| Resource-type coverage | [E2E resource types workflow](https://github.com/flisk-sh/flisk-cli/actions/workflows/e2e-resource-types.yml) starts each resource type on a real stack. **Official** |
-| Benchmarks | [Benchmarks workflow](https://github.com/flisk-sh/flisk-cli/actions/workflows/benchmarks.yml) records timings, including the 100-service ERP landscape. **Official** |
 | Scale fixture | [flisk-erp-system](https://github.com/flisk-sh/flisk-erp-system) is the multi-domain fixture used for scale testing. **Official** |
 | Recorded results | [Benchmark documentation](https://github.com/flisk-sh/flisk-cli/tree/main/docs/benchmarks) covers measurements and how to reproduce them. **Official** |
 | Scale benchmark | [Flisk scale and cold-boot measurements](https://github.com/flisk-sh/flisk-cli/blob/main/docs/benchmarks/scale-bench.md) explains the 100-service fixture, setup, and measurement caveats. **Official** |
