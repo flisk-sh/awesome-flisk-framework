@@ -3,14 +3,13 @@
 A curated map of **Flisk (Tilt Development Kit)**: the CLI, guides, examples, integrations, and community resources for running a microservice landscape locally with Docker and Tilt.
 
 <p>
-  <a href="https://github.com/flisk-sh/flisk/actions/workflows/ci.yml"><img alt="Core CI status" src="https://img.shields.io/github/actions/workflow/status/flisk-sh/flisk/ci.yml?branch=main&style=flat-square&label=CI&color=EE924E"></a>
-  <a href="https://github.com/flisk-sh/flisk/actions/workflows/e2e-journeys.yml"><img alt="End-to-end journeys status" src="https://img.shields.io/github/actions/workflow/status/flisk-sh/flisk/e2e-journeys.yml?branch=main&style=flat-square&label=E2E%20journeys&color=EE924E"></a>
-  <a href="https://github.com/flisk-sh/flisk"><img alt="Core repository stars" src="https://img.shields.io/github/stars/flisk-sh/flisk?style=flat-square&color=EE924E"></a>
+  <a href="https://github.com/flisk-sh/flisk-cli/actions/workflows/ci.yml"><img alt="Core CI status" src="https://img.shields.io/github/actions/workflow/status/flisk-sh/flisk-cli/ci.yml?branch=main&style=flat-square&label=CI&color=EE924E"></a>
+  <a href="https://github.com/flisk-sh/flisk-cli"><img alt="Core repository stars" src="https://img.shields.io/github/stars/flisk-sh/flisk?style=flat-square&color=EE924E"></a>
   <a href="https://www.npmjs.com/package/@flisk-sh/flisk"><img alt="Flisk CLI npm version" src="https://img.shields.io/npm/v/%40flisk-sh%2Fflisk?style=flat-square&color=EE924E"></a>
-  <a href="https://github.com/flisk-sh/flisk/blob/main/LICENSE"><img alt="Core project license" src="https://img.shields.io/github/license/flisk-sh/flisk?style=flat-square&color=EE924E"></a>
+  <a href="https://github.com/flisk-sh/flisk-cli/blob/main/LICENSE"><img alt="Core project license" src="https://img.shields.io/github/license/flisk-sh/flisk?style=flat-square&color=EE924E"></a>
 </p>
 
-[Quickstart](https://flisk.sh/docs/quickstart/) | [Core repository](https://github.com/flisk-sh/flisk) | [Examples](https://flisk.sh/docs/examples/) | [Notes and gists](#notes-and-gists) | [CI and benchmarks](#ci-and-benchmarks) | [Article index](https://flisk.sh/blog/)
+[Quickstart](https://flisk.sh/docs/quickstart/) | [Core repository](https://github.com/flisk-sh/flisk-cli) | [Examples](https://flisk.sh/docs/examples/) | [Notes and gists](#notes-and-gists) | [CI and benchmarks](#ci-and-benchmarks) | [Article index](https://flisk.sh/blog/)
 
 > [!NOTE]
 > This catalog is for the Flisk microservice development framework from [flisk-sh](https://github.com/flisk-sh). Flisk is an independent project built on [Tilt](https://tilt.dev); it is not affiliated with the electronics company also named Flisk.
@@ -38,30 +37,30 @@ A curated map of **Flisk (Tilt Development Kit)**: the CLI, guides, examples, in
 
 - [Flisk website](https://flisk.sh/): overview, documentation, and project news. **Official**
 - [Quickstart](https://flisk.sh/docs/quickstart/): install Flisk and run your first local stack. **Official**
-- [flisk](https://github.com/flisk-sh/flisk): the main public monorepo for the CLI, Tilt engine, and service discovery. **Official**
+- [flisk](https://github.com/flisk-sh/flisk-cli): the main public monorepo for the CLI, Tilt engine, and service discovery. **Official**
   - Install: `npm i -g @flisk-sh/flisk` or [the install script](https://flisk.sh/install.sh).
   - Run: `flisk doctor` then `flisk project example` / `flisk up`.
-  - Issues: [flisk issue tracker](https://github.com/flisk-sh/flisk/issues) only. This `awesome-flisk-framework` catalog is not the CLI.
+  - Issues: [flisk issue tracker](https://github.com/flisk-sh/flisk-cli/issues) only. This `awesome-flisk-framework` catalog is not the CLI.
 
 ## Core framework and releases
 
-- [CLI quick start and command overview](https://github.com/flisk-sh/flisk#quick-start): install Flisk, create a project, scaffold a resource, and run a stack. **Official**
+- [CLI quick start and command overview](https://github.com/flisk-sh/flisk-cli#quick-start): install Flisk, create a project, scaffold a resource, and run a stack. **Official**
 - [npm package](https://www.npmjs.com/package/@flisk-sh/flisk): install the Flisk CLI with npm or Bun. **Official**
 - [releases](https://github.com/flisk-sh/releases/releases): prebuilt Flisk CLI binaries for supported platforms. **Official**
 - [flisk.sh](https://github.com/flisk-sh/flisk-sh.github.io): source for the public install site and CLI installer. **Official**
 - [Install script](https://flisk.sh/install.sh): shell installer for the published CLI binary. **Official**
-- [Changelog](https://github.com/flisk-sh/flisk/releases): notable CLI and framework changes. **Official**
+- [Changelog](https://github.com/flisk-sh/flisk-cli/releases): notable CLI and framework changes. **Official**
 
 ## Documentation and reference
 
 - [website](https://github.com/flisk-sh/website): source for the official documentation and project site. **Official**
 - [Examples guide](https://flisk.sh/docs/examples/): walkthroughs of projects built with Flisk. **Official**
-- [Core repository docs](https://github.com/flisk-sh/flisk/tree/main/docs): detailed framework documentation. **Official**
+- [Core repository docs](https://github.com/flisk-sh/flisk-cli/tree/main/docs): detailed framework documentation. **Official**
 - [Contributing to flisk](https://github.com/flisk-sh/flisk-cli/blob/main/.github/CONTRIBUTING.md): development setup and contribution workflow. **Official**
-- [MCP guide](https://github.com/flisk-sh/flisk/blob/main/docs/mcp.md): scaffold a Model Context Protocol server as a resource that `flisk up` starts like any other service. **Official**
-- [Bring-your-own (BYO) guide](https://github.com/flisk-sh/flisk/blob/main/docs/byo.md): wrap an existing service with Flisk orchestration without generating application code. **Official**
-- [WSL2 guide](https://github.com/flisk-sh/flisk/blob/main/docs/wsl2.md): run Flisk on Windows through WSL2. **Official**
-- [Honest comparison](https://github.com/flisk-sh/flisk/blob/main/docs/compare-honest.md): where Flisk fits next to Compose and Kubernetes, and where it does not. **Official**
+- [MCP guide](https://github.com/flisk-sh/flisk-cli/blob/main/docs/mcp.md): scaffold a Model Context Protocol server as a resource that `flisk up` starts like any other service. **Official**
+- [Bring-your-own (BYO) guide](https://github.com/flisk-sh/flisk-cli/blob/main/docs/byo.md): wrap an existing service with Flisk orchestration without generating application code. **Official**
+- [WSL2 guide](https://github.com/flisk-sh/flisk-cli/blob/main/docs/wsl2.md): run Flisk on Windows through WSL2. **Official**
+- [Honest comparison](https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare-honest.md): where Flisk fits next to Compose and Kubernetes, and where it does not. **Official**
 
 ## CI and benchmarks
 
@@ -69,13 +68,10 @@ Live checks, end-to-end coverage, and benchmark records for the core framework.
 
 | Signal | Resource |
 | --- | --- |
-| Continuous integration | [Core CI workflow](https://github.com/flisk-sh/flisk/actions/workflows/ci.yml) validates the main repository checks. **Official** |
-| Journey coverage | [E2E journeys workflow](https://github.com/flisk-sh/flisk/actions/workflows/e2e-journeys.yml) runs the first-run demo, quickstart, and other user journeys against a real stack. **Official** |
-| Resource-type coverage | [E2E resource types workflow](https://github.com/flisk-sh/flisk/actions/workflows/e2e-resource-types.yml) starts each resource type on a real stack. **Official** |
-| Benchmarks | [Benchmarks workflow](https://github.com/flisk-sh/flisk/actions/workflows/benchmarks.yml) records timings, including the 100-service ERP landscape. **Official** |
+| Continuous integration | [Core CI workflow](https://github.com/flisk-sh/flisk-cli/actions/workflows/ci.yml) validates the main repository checks. **Official** |
 | Scale fixture | [flisk-erp-system](https://github.com/flisk-sh/flisk-erp-system) is the multi-domain fixture used for scale testing. **Official** |
 | Recorded results | [Benchmark documentation](https://github.com/flisk-sh/flisk-cli/tree/main/docs/benchmarks) covers measurements and how to reproduce them. **Official** |
-| Scale benchmark | [Flisk scale and cold-boot measurements](https://github.com/flisk-sh/flisk/blob/main/docs/benchmarks/scale-bench.md) explains the 100-service fixture, setup, and measurement caveats. **Official** |
+| Scale benchmark | [Flisk scale and cold-boot measurements](https://github.com/flisk-sh/flisk-cli/blob/main/docs/benchmarks/scale-bench.md) explains the 100-service fixture, setup, and measurement caveats. **Official** |
 
 For current run state, open a workflow above. Result files are point-in-time records, not a live performance dashboard.
 
@@ -322,20 +318,20 @@ Short public notes. These are **not** product reviews.
 **Official** = written by Flisk maintainers or website contributors.
 
 **Community** = independent authors.
-Prefer [flisk docs](https://github.com/flisk-sh/flisk/tree/main/docs) when the gist and the docs disagree.
+Prefer [flisk docs](https://github.com/flisk-sh/flisk-cli/tree/main/docs) when the gist and the docs disagree.
 
 | Title | URL | Topic | Label | Maps to |
 | --- | --- | --- | --- | --- |
-| ["Bind for 0.0.0.0:PORT failed: port is already allocated" every time I add a new service](https://gist.github.com/kburym/72921806b31b037686d0539fbe9b0643) | [Permalink](https://gist.github.com/kburym/72921806b31b037686d0539fbe9b0643) | ports | **Official** | [`flisk resources --ports`](https://github.com/flisk-sh/flisk#quick-start) |
+| ["Bind for 0.0.0.0:PORT failed: port is already allocated" every time I add a new service](https://gist.github.com/kburym/72921806b31b037686d0539fbe9b0643) | [Permalink](https://gist.github.com/kburym/72921806b31b037686d0539fbe9b0643) | ports | **Official** | [`flisk resources --ports`](https://github.com/flisk-sh/flisk-cli#quick-start) |
 | ["Error: connect ECONNREFUSED 127.0.0.1" between two of my own containers — the localhost trap](https://gist.github.com/kburym/39c7cd4e88cbcafb3e2d55fcbb13fdce) | [Permalink](https://gist.github.com/kburym/39c7cd4e88cbcafb3e2d55fcbb13fdce) | networking | **Official** | Local routing and `*.localhost` example |
-| ["depends_on doesn't wait for another service" — the Docker Compose startup-order trap](https://gist.github.com/kburym/c3f873b9132ef7f622fc75359675f3fe) | [Permalink](https://gist.github.com/kburym/c3f873b9132ef7f622fc75359675f3fe) | compose | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk#quick-start) |
+| ["depends_on doesn't wait for another service" — the Docker Compose startup-order trap](https://gist.github.com/kburym/c3f873b9132ef7f622fc75359675f3fe) | [Permalink](https://gist.github.com/kburym/c3f873b9132ef7f622fc75359675f3fe) | compose | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk-cli#quick-start) |
 | [Cannot find module errors across my TypeScript monorepo services — the tsconfig paths trap](https://gist.github.com/kburym/74c419dab1f9901b9a26c9c25aea20f8) | [Permalink](https://gist.github.com/kburym/74c419dab1f9901b9a26c9c25aea20f8) | typescript | **Official** | TypeScript generator and wiring overview |
-| [Bun's --hot flag silently stopped working the moment I put it in Docker. Here's why](https://gist.github.com/kburym/f0d3b98aadc3b754cb19f108be020ef8) | [Permalink](https://gist.github.com/kburym/f0d3b98aadc3b754cb19f108be020ef8) | bun | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk#quick-start) |
-| [Minikube ate 12GB of my RAM and took 11 minutes to boot. Here's what I replaced it with](https://gist.github.com/kburym/cefe315108b0329d52b7c06b0a92f42a) | [Permalink](https://gist.github.com/kburym/cefe315108b0329d52b7c06b0a92f42a) | k8s-local | **Official** | [Flisk features and local runtime](https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md) |
-| [I fixed my CORS hell and port-collision nightmare by killing my Docker Compose file](https://gist.github.com/kburym/5022d1d89c9765e039946b2601bf12ae) | [Permalink](https://gist.github.com/kburym/5022d1d89c9765e039946b2601bf12ae) | networking | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk#quick-start) |
-| [Building an internal developer platform? Start with the local dev loop (open-source CLI)](https://gist.github.com/kburym/8c19fd35d154813ab2857cb88cae8e71) | [Permalink](https://gist.github.com/kburym/8c19fd35d154813ab2857cb88cae8e71) | idp | **Official** | [Flisk project overview](https://github.com/flisk-sh/flisk/blob/main/docs/project-overview.md) |
-| [Cut new-developer setup time from 2 days to 8 minutes (microservices onboarding)](https://gist.github.com/kburym/33987f91306a7dca491a785dbdd65d57) | [Permalink](https://gist.github.com/kburym/33987f91306a7dca491a785dbdd65d57) | onboarding | **Official** | [`flisk project example`](https://github.com/flisk-sh/flisk#quick-start) |
-| [Docker Compose vs Kubernetes locally: how to run microservices without a cluster (FAQ)](https://gist.github.com/kburym/7f87dda05cd796e3dc5b2cb960ff7e32) | [Permalink](https://gist.github.com/kburym/7f87dda05cd796e3dc5b2cb960ff7e32) | faq | **Official** | [Flisk comparison docs](https://github.com/flisk-sh/flisk/blob/main/docs/compare-honest.md) |
+| [Bun's --hot flag silently stopped working the moment I put it in Docker. Here's why](https://gist.github.com/kburym/f0d3b98aadc3b754cb19f108be020ef8) | [Permalink](https://gist.github.com/kburym/f0d3b98aadc3b754cb19f108be020ef8) | bun | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk-cli#quick-start) |
+| [Minikube ate 12GB of my RAM and took 11 minutes to boot. Here's what I replaced it with](https://gist.github.com/kburym/cefe315108b0329d52b7c06b0a92f42a) | [Permalink](https://gist.github.com/kburym/cefe315108b0329d52b7c06b0a92f42a) | k8s-local | **Official** | [Flisk features and local runtime](https://github.com/flisk-sh/flisk-cli/blob/main/docs/FEATURES.md) |
+| [I fixed my CORS hell and port-collision nightmare by killing my Docker Compose file](https://gist.github.com/kburym/5022d1d89c9765e039946b2601bf12ae) | [Permalink](https://gist.github.com/kburym/5022d1d89c9765e039946b2601bf12ae) | networking | **Official** | [`flisk up`](https://github.com/flisk-sh/flisk-cli#quick-start) |
+| [Building an internal developer platform? Start with the local dev loop (open-source CLI)](https://gist.github.com/kburym/8c19fd35d154813ab2857cb88cae8e71) | [Permalink](https://gist.github.com/kburym/8c19fd35d154813ab2857cb88cae8e71) | idp | **Official** | [Flisk project overview](https://github.com/flisk-sh/flisk-cli/blob/main/docs/project-overview.md) |
+| [Cut new-developer setup time from 2 days to 8 minutes (microservices onboarding)](https://gist.github.com/kburym/33987f91306a7dca491a785dbdd65d57) | [Permalink](https://gist.github.com/kburym/33987f91306a7dca491a785dbdd65d57) | onboarding | **Official** | [`flisk project example`](https://github.com/flisk-sh/flisk-cli#quick-start) |
+| [Docker Compose vs Kubernetes locally: how to run microservices without a cluster (FAQ)](https://gist.github.com/kburym/7f87dda05cd796e3dc5b2cb960ff7e32) | [Permalink](https://gist.github.com/kburym/7f87dda05cd796e3dc5b2cb960ff7e32) | faq | **Official** | [Flisk comparison docs](https://github.com/flisk-sh/flisk-cli/blob/main/docs/compare-honest.md) |
 | [Run 100 microservices locally in ~8 min, no Kubernetes — quick-start for Flisk CLI](https://gist.github.com/kburym/f94342ec2d6b5a03a86f8d6a2553abd5) | [Permalink](https://gist.github.com/kburym/f94342ec2d6b5a03a86f8d6a2553abd5) | quickstart | **Official** | [Scale benchmark and caveats](#ci-and-benchmarks) |
 
 Maintainer notes: [kburym gists](https://gist.github.com/kburym) **Official**
@@ -366,7 +362,7 @@ Maintainer notes: [kburym gists](https://gist.github.com/kburym) **Official**
 
 ## Adopters
 
-Teams that run `flisk up` on their own code, listed with their consent. The full list and the form to add your team are in [ADOPTERS.md](https://github.com/flisk-sh/flisk/blob/main/docs/project/ADOPTERS.md).
+Teams that run `flisk up` on their own code, listed with their consent. The full list and the form to add your team are in [ADOPTERS.md](https://github.com/flisk-sh/flisk-cli/blob/main/docs/project/ADOPTERS.md).
 
 - [TubeHaus](https://github.com/biolend83/tubehaus): self-hosted video stack with an optional Flisk start path next to Docker Compose; the setup was proved with a real `flisk up`. **Community**
 - [Lekast](https://www.linkedin.com/company/lekast/): runs Flisk on its own repositories. **Community**
@@ -380,7 +376,7 @@ Bring a Compose, Procfile, or Dockerfile project to Flisk without rewriting it, 
 
 - [flisk-import](https://github.com/flisk-sh/flisk-import): scan a repo and import its Procfile, Compose, Dockerfile, and `package.json` services into Flisk. Keeps ports, healthchecks, env, volume names, and the Compose project name. **Official**
 - [flisk-export](https://github.com/flisk-sh/flisk-export): write `render.yaml`, `wrangler.toml`, or Compose files from `service.json`. Files only; it never deploys. **Official**
-- [Bring-your-own guide](https://github.com/flisk-sh/flisk/blob/main/docs/byo.md): wrap an existing service with Flisk orchestration. **Official**
+- [Bring-your-own guide](https://github.com/flisk-sh/flisk-cli/blob/main/docs/byo.md): wrap an existing service with Flisk orchestration. **Official**
 
 ## Apps and tools built with Flisk
 
@@ -413,7 +409,7 @@ Flisk works across a broad local-development stack. This index separates core re
 - [Bash](https://savannah.gnu.org/projects/bash/): used by install, release, and generated container scripts. **Core scripts**
 - [Vite](https://vite.dev/): generated frontend development and build configuration. **Generated apps**
 
-Flisk references: [core repository and install methods](https://github.com/flisk-sh/flisk), [CLI package manifest](https://github.com/flisk-sh/flisk/blob/main/cli/package.json), [feature reference](https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md).
+Flisk references: [core repository and install methods](https://github.com/flisk-sh/flisk-cli), [CLI package manifest](https://github.com/flisk-sh/flisk-cli/blob/main/cli/package.json), [feature reference](https://github.com/flisk-sh/flisk-cli/blob/main/docs/FEATURES.md).
 
 </details>
 
@@ -427,7 +423,7 @@ Flisk references: [core repository and install methods](https://github.com/flisk
 - [Commander.js](https://github.com/tj/commander.js): command and option parsing for the `flisk` CLI. **Core CLI**
 - [Handlebars](https://handlebarsjs.com/): templates used to generate service files and configuration. **Core generator**
 
-Flisk references: [CLI dependencies](https://github.com/flisk-sh/flisk/blob/main/cli/package.json), [frontend framework providers](https://github.com/flisk-sh/flisk/blob/main/docs/frontend-framework-providers.md), [ecommerce example](https://github.com/flisk-sh/flisk-ecommerce-example), [auth, queue, and email example](https://github.com/flisk-sh/flisk-auth-queue-email-example).
+Flisk references: [CLI dependencies](https://github.com/flisk-sh/flisk-cli/blob/main/cli/package.json), [frontend framework providers](https://github.com/flisk-sh/flisk-cli/blob/main/docs/frontend-framework-providers.md), [ecommerce example](https://github.com/flisk-sh/flisk-ecommerce-example), [auth, queue, and email example](https://github.com/flisk-sh/flisk-auth-queue-email-example).
 
 </details>
 
@@ -443,7 +439,7 @@ Flisk references: [CLI dependencies](https://github.com/flisk-sh/flisk/blob/main
 - [Prisma](https://www.prisma.io/docs): opt-in schema, client, and migration workflow for backend resources. **Optional generator**
 - [NATS](https://docs.nats.io/), including [JetStream](https://docs.nats.io/nats-concepts/jetstream): messaging and persistence demonstrated in Flisk's queue example. **Optional service and example**
 
-Flisk references: [feature reference](https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md), [core architecture and requirements](https://github.com/flisk-sh/flisk#requirements), [auth, queue, and email example](https://github.com/flisk-sh/flisk-auth-queue-email-example).
+Flisk references: [feature reference](https://github.com/flisk-sh/flisk-cli/blob/main/docs/FEATURES.md), [core architecture and requirements](https://github.com/flisk-sh/flisk-cli#requirements), [auth, queue, and email example](https://github.com/flisk-sh/flisk-auth-queue-email-example).
 
 </details>
 
@@ -461,7 +457,7 @@ Flisk references: [feature reference](https://github.com/flisk-sh/flisk/blob/mai
 - [Verdaccio](https://www.verdaccio.org/docs/installation/): private local npm registry. Requires a Flisk license. **Paid optional service**
 - [Sablier](https://sablierapp.dev/): on-demand service start and stop. Requires a Flisk license. **Paid optional service**
 
-Flisk references: [optional infrastructure and premium features](https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md), [auth, queue, and email example](https://github.com/flisk-sh/flisk-auth-queue-email-example).
+Flisk references: [optional infrastructure and premium features](https://github.com/flisk-sh/flisk-cli/blob/main/docs/FEATURES.md), [auth, queue, and email example](https://github.com/flisk-sh/flisk-auth-queue-email-example).
 
 </details>
 
@@ -478,13 +474,13 @@ Flisk references: [optional infrastructure and premium features](https://github.
 - [GNU Make](https://www.gnu.org/software/make/): common contributor commands such as `make test` and `make help`. **Core development**
 - [pre-commit](https://pre-commit.com/): local hook runner configured for the core repository. **Core development**
 
-Flisk references: [CLI scripts and dependencies](https://github.com/flisk-sh/flisk/blob/main/cli/package.json), [CI workflows](https://github.com/flisk-sh/flisk/tree/main/.github/workflows), [repository hook configuration](https://github.com/flisk-sh/flisk/blob/main/.pre-commit-config.yaml).
+Flisk references: [CLI scripts and dependencies](https://github.com/flisk-sh/flisk-cli/blob/main/cli/package.json), [CI workflows](https://github.com/flisk-sh/flisk-cli/tree/main/.github/workflows), [repository hook configuration](https://github.com/flisk-sh/flisk-cli/blob/main/.pre-commit-config.yaml).
 
 </details>
 
 ## Development, deployment, and observability
 
-- [Feature reference](https://github.com/flisk-sh/flisk/blob/main/docs/FEATURES.md): project and resource features, including monitoring, ELK, Debezium CDC, and local registry options. **Official**
+- [Feature reference](https://github.com/flisk-sh/flisk-cli/blob/main/docs/FEATURES.md): project and resource features, including monitoring, ELK, Debezium CDC, and local registry options. **Official**
 - [flisk-docker-compose-example](https://github.com/flisk-sh/flisk-docker-compose-example): run the Flisk CLI and its development workflow from Docker Compose. **Official**
 
 ## Security and identity
@@ -496,16 +492,16 @@ Flisk references: [CLI scripts and dependencies](https://github.com/flisk-sh/fli
 ## Extensions and historical projects
 
 - [Current CLI extensions](https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext): extension and IDE integration source maintained in the core monorepo. **Official**
-- [flisk-discovery](https://github.com/flisk-sh/flisk): **Archived.** Earlier standalone service-discovery repository; current development is in [flisk](https://github.com/flisk-sh/flisk).
-- [flisk-ext](https://github.com/flisk-sh/flisk): **Archived.** Earlier extensions repository. Use the [current Flisk extension source](https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext) for current work.
+- [flisk-discovery](https://github.com/flisk-sh/flisk-cli): **Archived.** Earlier standalone service-discovery repository; current development is in [flisk](https://github.com/flisk-sh/flisk-cli).
+- [flisk-ext](https://github.com/flisk-sh/flisk-cli): **Archived.** Earlier extensions repository. Use the [current Flisk extension source](https://github.com/flisk-sh/flisk-cli/tree/main/runtime/ext) for current work.
 - [flisk](https://github.com/flisk-sh/tdk): **Archived.** Earlier platform specifications and generators repository; consult the current core repository and website for maintained material.
 
 ## Community and contribution
 
 - [Flisk organization](https://github.com/flisk-sh): official public repositories and projects.
 - [Organization profile source](https://github.com/flisk-sh/.github/tree/main/profile): source for the public Flisk organization profile.
-- [Open an issue on flisk](https://github.com/flisk-sh/flisk/issues): ask questions, report a bug, or suggest a framework improvement.
-- [Good first issues](https://github.com/flisk-sh/flisk/labels/good%20first%20issue): beginner-friendly ways to contribute to the core project.
+- [Open an issue on flisk](https://github.com/flisk-sh/flisk-cli/issues): ask questions, report a bug, or suggest a framework improvement.
+- [Good first issues](https://github.com/flisk-sh/flisk-cli/labels/good%20first%20issue): beginner-friendly ways to contribute to the core project.
 
 ## Contributing to this catalog
 

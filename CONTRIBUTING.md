@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping make the Flisk resource catalog more useful. This repository is a curated directory for developers using or extending [Flisk](https://github.com/flisk-sh/flisk).
+Thanks for helping make the Flisk resource catalog more useful. This repository is a curated directory for developers using or extending [Flisk](https://github.com/flisk-sh/flisk-cli).
 
 ## What belongs here
 
