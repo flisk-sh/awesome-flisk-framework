@@ -77,7 +77,7 @@ For current run state, open a workflow above. Result files are point-in-time rec
 
 ## Learning and articles
 
-- [Flisk Labs](https://practice.flisk.si/) ([source](https://github.com/flisk-sh/flisk-labs)): ordered lessons with captured CLI output, the files each command writes, and a static replay. Labs 02 and 03 are marked pending until their capture image is published. **Official**
+- [Flisk Learn](https://learn.flisk.si/) ([source](https://github.com/flisk-sh/learn)): short courses, hands-on labs that check your work, and a practice exam on Flisk and AI engineering. **Official**
 - [Flisk blog](https://flisk.sh/blog/): browse the complete official article library. **Official**
 
 <details>
