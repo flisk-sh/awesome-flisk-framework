@@ -48,7 +48,8 @@
     "vite-client-types": "report",
     "shared-files": "report",
     "shared-legal-pages": "report",
-    "third-party-hosts": "report"
+    "third-party-hosts": "report",
+    "crawl-loop": "report"
   },
   "status": "experimental",
   "owner": "@odykyi",
