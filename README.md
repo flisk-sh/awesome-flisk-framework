@@ -388,7 +388,7 @@ Bring a Compose, Procfile, or Dockerfile project to Flisk without rewriting it, 
 - [awesome-claude-skills](https://github.com/flisk-sh/awesome-claude-skills): run small web and GitHub tools on your own GitHub. **Official**
 - [live-preview](https://github.com/flisk-sh/live-preview): public HTTPS link for a Docker stack on a GitHub Actions runner. **Official**
 - [command-comparer](https://github.com/flisk-sh/command-comparer): Flisk next to Terraform, CDK, Compose, Tilt, Skaffold, and more, with a source for every cell. **Official**
-- [roadmap](https://github.com/flisk-sh/roadmap): community-edited map of local DevEx tools. **Official**
+- [awesome-devtools](https://github.com/flisk-sh/awesome-devtools): community-edited map of local DevEx tools. **Official**
 - [awesome-rea-flisk-cases](https://github.com/flisk-sh/awesome-rea-flisk-cases): reverse-engineer apps and rebuild them with Flisk. **Official**
 - [flisk-model](https://github.com/flisk-sh/flisk-model): a 62-question test of whether a small model can write correct Flisk config files. **Official**
 
