@@ -27,9 +27,9 @@ jobs:
           persist-credentials: false
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          # Hosts that block crawlers and temporary server failures are non-blocking.
+          # Hosts that block crawlers, temporary server failures and slow answers are non-blocking.
           args: >-
             --verbose --no-progress --scheme https --scheme http --exclude-all-private
-            --max-concurrency 6 --max-retries 1 --timeout 12
+            --max-concurrency 6 --max-retries 1 --timeout 12 --accept-timeouts
             --accept '200..=299,403,429,500,502,503,504' README.md
           token: ''
