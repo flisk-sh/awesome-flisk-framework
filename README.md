@@ -385,7 +385,7 @@ Bring a Compose, Procfile, or Dockerfile project to Flisk without rewriting it, 
 - [citable](https://github.com/flisk-sh/citable): check whether AI answers can cite your site. **Official**
 - [readme-score](https://github.com/flisk-sh/readme-score): score a README out of 100, with a fix for every miss. **Official**
 - [helpdock](https://github.com/flisk-sh/helpdock): your docs as a help center that answers with sources, with an MCP server. **Official**
-- [flisk-tools](https://github.com/flisk-sh/flisk-tools): run small web and GitHub tools on your own GitHub. **Official**
+- [awesome-claude-skills](https://github.com/flisk-sh/awesome-claude-skills): run small web and GitHub tools on your own GitHub. **Official**
 - [live-preview](https://github.com/flisk-sh/live-preview): public HTTPS link for a Docker stack on a GitHub Actions runner. **Official**
 - [command-comparer](https://github.com/flisk-sh/command-comparer): Flisk next to Terraform, CDK, Compose, Tilt, Skaffold, and more, with a source for every cell. **Official**
 - [roadmap](https://github.com/flisk-sh/roadmap): community-edited map of local DevEx tools. **Official**
